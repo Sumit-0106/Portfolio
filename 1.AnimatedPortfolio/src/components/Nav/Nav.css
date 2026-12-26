@@ -1,0 +1,104 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    height: 80px;
+    width: 100%;
+    background-color: #040b15;
+    position: fixed;
+    top: 0;
+    z-index: 20;
+
+
+}
+nav ul a{
+    cursor: pointer;
+
+}
+nav ul a:hover{
+    color:aqua;
+    border-bottom: 2px solid white;
+}
+.active{
+    color:aqua;
+    border-bottom: 2px solid white;
+}
+
+.hamburger{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+    display: none;
+    transition:all 0.5s;
+}
+
+.ham{
+    width: 40px;
+    height: 2px;
+    background-color: white;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    gap: 40px;
+    color: white;
+    font-size: 20px;
+}
+nav h1{
+    color: transparent;
+    font-size: 30px;
+    font-weight: 700;
+    background: linear-gradient(to right, blue, white);
+    background-clip: text;
+   
+}
+.mobilemenu{
+   
+    position: absolute;
+    top: 80px;
+    width: 100%;
+    height: 100vh;
+   
+    right: 0;
+    backdrop-filter: blur(7px);
+    transform: translateX(100%);
+    flex-direction: column;
+    transition: all 0.5s;
+    gap:30px;
+    background-color: #0a192f;
+    color: white;
+}
+.activemobile{
+     transform: translateX(0%);
+}
+
+.activeham .ham:nth-child(1){
+    transform:rotate(45deg);
+
+}
+.activeham .ham:nth-child(2){
+    opacity:0;
+
+}
+.activeham .ham:nth-child(3){
+    transform:rotate(-45deg);
+    position:relative;
+    top:-12px
+
+}
+
+@media (max-width:750px){
+    .desktopmenu{
+        display: none;
+    }
+
+    .hamburger{
+        display: flex;
+    }
+}
+
